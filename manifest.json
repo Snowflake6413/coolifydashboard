@@ -1,0 +1,13 @@
+{
+  "minVersion": 1,
+  "manifestVersion": 2,
+  "appVersion": "v0.1.0",
+  "waf": false,
+  "id": "com.snowflake6413.coolifypanel",
+  "name": "Coolify Dashboard",
+  "author": "Snowflake6413",
+  "description": "Monitor your collify server on your Kindle!",
+  "repo": "https://github.com/KindleModding/KWebBrew",
+  "icon": "icon.jpg",
+  "entrypoint": "index.html"
+}
